@@ -2,8 +2,8 @@
 * open space test environment 
 * Doors
 * Moving platform 
+* Items 
+* Inventory 
 * Melee attack
 * Ranged weapon 
-* Inventory 
-* Items 
 * Dummy opponents
