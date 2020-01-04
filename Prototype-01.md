@@ -5,5 +5,6 @@
 * Items 
 * Inventory 
 * Melee attack
-* Ranged weapon 
+* Ranged weapon
+* Ground trap
 * Dummy opponents
