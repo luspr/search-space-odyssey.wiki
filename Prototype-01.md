@@ -1,5 +1,5 @@
 * 3rd person player movement
-* Build first test environment 
+* open space test environment 
 * Doors
 * Moving platform 
 * Melee attack
