@@ -7,4 +7,5 @@
 * Melee attack
 * Ranged weapon
 * Ground trap
+* Door trap
 * Dummy opponents
