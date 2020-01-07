@@ -2,7 +2,7 @@ This is the main page of the first prototype for the game project. This prototyp
 
 The following list contains features that are to be implemented with Prototype 01.
 
-* [3rd person player movement](3P mechanics)
+* [3P](3P mechanics)
 * open space test environment 
 * [Doors](Door)
 * Moving platform 
