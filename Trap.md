@@ -1,0 +1,1 @@
+This page contains resources and ideas related to traps.
