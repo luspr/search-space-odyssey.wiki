@@ -2,6 +2,7 @@ This is the main page of the first prototype for the game project. This prototyp
 
 The following list contains features that are to be implemented with Prototype 01.
 
+* [3rd person movement](3rd_person_movement)
 * [Environment](Environment)
 * [Doors](Door)
 * [Moving platforms](Moving_platform)
