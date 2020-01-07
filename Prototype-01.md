@@ -5,7 +5,7 @@ The following list contains features that are to be implemented with Prototype 0
 * [Environment](Environment)
 * [Doors](Door)
 * [Moving platforms](Moving platform)
-* [Items and inventory ](Items and inventory )
+* [Items and inventory](Items and inventory)
 * [Melee attack](Weapon)
 * [Ranged weapon](Weapon)
 * [Ground traps](Trap)
