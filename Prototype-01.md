@@ -4,11 +4,10 @@ The following list contains features that are to be implemented with Prototype 0
 
 * [Environment](Environment)
 * [Doors](Door)
-* [Moving platform ](Moving platform )Moving platform 
-* Items 
-* Inventory 
-* Melee attack
-* Ranged weapon
-* Ground trap
-* Door trap
-* Dummy opponents
+* [Moving platforms](Moving platform)
+* [Items and inventory ](Items and inventory )
+* [Melee attack](Weapon)
+* [Ranged weapon](Weapon)
+* [Ground traps](Trap)
+* [Door traps](Trap)
+* [Dummy opponents](Opponent)
