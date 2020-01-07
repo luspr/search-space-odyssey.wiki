@@ -2,10 +2,9 @@ This is the main page of the first prototype for the game project. This prototyp
 
 The following list contains features that are to be implemented with Prototype 01.
 
-* [3P](third person mechanics)
 * [Environment](Environment)
 * [Doors](Door)
-* Moving platform 
+* [Moving platform ](Moving platform )Moving platform 
 * Items 
 * Inventory 
 * Melee attack
