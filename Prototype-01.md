@@ -4,7 +4,7 @@ The following list contains features that are to be implemented with Prototype 0
 
 * [3rd person player movement](3rd person player movement)
 * open space test environment 
-* Doors
+* [Door](Doors)
 * Moving platform 
 * Items 
 * Inventory 
